@@ -1,0 +1,64 @@
+
+body {
+    font-family: Arial;
+    background: #0b1a2f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* LOGIN BOX */
+.login-box {
+    background: #132b4f;
+    padding: 30px;
+    width: 300px;
+    border-radius: 12px;
+    text-align: center;
+    color: white;
+}
+
+/* INPUTS */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+/* PASSWORD BOX */
+.password-box {
+    position: relative;
+    width: 100%;
+}
+
+.password-box input {
+    width: 100%;
+    padding-right: 40px;
+    box-sizing: border-box;
+}
+
+.password-box span {
+    position: absolute;
+    right: 10px;
+    top: 12px;
+    cursor: pointer;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    background: #4fc3f7;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+#error {
+    color: red;
+    margin-top: 10px;
+}
